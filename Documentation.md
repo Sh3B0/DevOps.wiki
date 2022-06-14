@@ -1,5 +1,3 @@
-# Documentation
-
 > Work documentation and best practices followed during each phase.
 
 1. [Development](https://github.com/Sh3B0/DevOps/wiki/1-development.md)
