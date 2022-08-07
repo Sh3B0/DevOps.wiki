@@ -7,12 +7,12 @@ Each phase in the DevOps cycle has a corresponding Markdown file that contains:
 - Best practices learned.
 
 ## Phases
-1. [Development](./1-development.md)
-2. [Testing](./2-testing.md)
-3. [Building](3-building.md)
-4. [Continuous Integration](./4-CI.md)
-5. [Infrastructure as Code](./5-IaC.md)
-6. [Continuous Deployment](./6-CD.md)
-7. [Monitoring](./7-monitoring.md)
-8. [Container Orchestration](./8-container-orchestration.md)
+1. [Development](https://github.com/Sh3B0/DevOps/wiki/1-development)
+2. [Testing](https://github.com/Sh3B0/DevOps/wiki/2-testing)
+3. [Building](https://github.com/Sh3B0/DevOps/wiki/3-building)
+4. [Continuous Integration](https://github.com/Sh3B0/DevOps/wiki/4-CI)
+5. [Infrastructure as Code](https://github.com/Sh3B0/DevOps/wiki/5-IaC)
+6. [Continuous Deployment](https://github.com/Sh3B0/DevOps/wiki/6-CD)
+7. [Monitoring](https://github.com/Sh3B0/DevOps/wiki/7-monitoring)
+8. [Container Orchestration](https://github.com/Sh3B0/DevOps/wiki/8-container-orchestration)
 
